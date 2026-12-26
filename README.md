@@ -79,13 +79,13 @@ Built the retrieval behind the platform's AI answers with Gemini and Qdrant: **5
 
 [SignEase](https://github.com/Elarionitis/SignEase) · Nov 25, 2026<br><sub>SignEase is a real-time sign language recognition web application that lets…</sub>
 
+[ElaRx](https://github.com/Elarionitis/ElaRx) · Nov 25, 2026<br><sub>My portfolio website</sub>
+
 [aeris](https://github.com/Elarionitis/aeris) · Nov 22, 2026<br><sub>AI-powered air-quality intelligence platform for AQI forecasting, pollution…</sub>
 
 [repo-context-mcp](https://github.com/Elarionitis/repo-context-mcp) · Nov 17, 2026<br><sub>Lightweight MCP server that fetches GitHub repository context and converts it…</sub>
 
 [Orbit](https://github.com/Elarionitis/Orbit) · Nov 8, 2026<br><sub>Orbit - A lightweight multi-client TCP chat application built in C++17 using…</sub>
-
-[OS](https://github.com/Elarionitis/OS) · Oct 27, 2026<br><sub>Operating Systems lab work, assignments, and C implementations covering…</sub>
 <!-- recent_repos ends -->
 
 <sub>Updated daily from my public repositories.</sub>
